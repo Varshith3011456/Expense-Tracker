@@ -5,11 +5,14 @@ let amount = document.getElementById("amount");
 let list = document.getElementById("list");
 
 let expenses = []
-let savedExpenses = localStorage.getItem("expenses");
-if (savedExpenses) {
-    expenses = JSON.parse(savedExpenses);
-    renderExpenses();
-}
+
+document.addEventListener("DOMContentLoaded", function () {
+    let savedExpenses = localStorage.getItem("expenses");
+    if (savedExpenses) {
+        expenses = JSON.parse(savedExpenses);
+        renderExpenses();
+    }
+});
 
 add.onclick = function(){
 
@@ -60,3 +63,4 @@ function renderExpenses() {
     localStorage.setItem("expenses", JSON.stringify(expenses));
 
 }
+
