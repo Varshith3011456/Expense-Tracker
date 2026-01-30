@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: #6c608c;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+/* Main Card */
+.main {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+h1 {
+    color: #112330;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Input Section */
+.screen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.screen input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.screen input:focus {
+    border-color: #6c608c;
+}
+
+/* Add Button */
+#add {
+    padding: 12px 18px;
+    background: #35275d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#add:hover {
+    opacity: 0.9;
+}
+
+/* Total Section */
+#tot {
+    width: 100%;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+#total {
+    margin-left: 8px;
+    font-size: 20px;
+    color: #112330;
+    font-weight: bold;
+}
+
+/* Expense List */
+#list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Expense Row */
+#list div {
+    background: #e9f5f2;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Text */
+#list span {
+    font-size: 14px;
+    color: #112330;
+}
+
+/* Delete Button */
+#list button {
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#list button:hover {
+    opacity: 0.85;
+}
